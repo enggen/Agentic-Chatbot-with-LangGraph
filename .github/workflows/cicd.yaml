@@ -181,7 +181,6 @@ jobs:
             --name stapp \
             -p 8501:8501 \
             -e OPENAI_API_KEY \
-            -e GOOGLE_API_KEY \
             -e TAVILY_API_KEY \
             -e OPENWEATHER_API_KEY \
             -e LANGSMITH_TRACING \
